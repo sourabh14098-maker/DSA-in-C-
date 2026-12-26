@@ -26,4 +26,4 @@ problem-solving and programming skills.
 
 ## Author
 
-Sourabh Raj | Aspiring Software Developer
+Sourabh Raj | Aspiring Software Developer.
